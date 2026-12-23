@@ -1,16 +1,18 @@
-## Hi there 👋
+# Ahmed Emad · أحمد عماد
 
-<!--
-**ahmedemadxd/ahmedemadxd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**مؤسس طازة وأوردرنا وكيميت برودكشن — ببني منتجات رقمية من بورسعيد، مصر.**
+**Founder of Taza, Ordarna and Kimet Production — building digital products from Port Said, Egypt.**
 
-Here are some ideas to get you started:
+## المشاريع · Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **طازة (Taza)** — تطبيق طلبات الطعام والاحتياجات المنزلية · [foodtaza.com](https://foodtaza.com)
+- **أوردرنا (Ordarna)** — منصة منيو وطلبات أونلاين للمطاعم والكافيهات · [kimetproduction.com](https://kimetproduction.com)
+- **كيميت برودكشن (Kimet Production)** — شركة برمجة وتقنية · [kimetproduction.com](https://kimetproduction.com)
+- **بوجبان (Bogban)** — منصة تواصل اجتماعي مصرية
+
+## روابط · Links
+
+- الموقع الرسمي · Website: https://ahmed-emad-5lo.pages.dev
+- ويكيداتا · Wikidata: https://www.wikidata.org/wiki/Q142888494
+- إنستجرام · Instagram: https://www.instagram.com/ahmedemadxd
+- فيسبوك · Facebook: https://www.facebook.com/ahmedemadxd
